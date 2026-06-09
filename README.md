@@ -1,36 +1,133 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Funnel IQ
 
-## Getting Started
+Funnel IQ is a modern analytics dashboard built with **Next.js 16**, **React 19**, **TypeScript**, **Tailwind CSS**, and **Zustand**. It helps visualize funnel performance, monitor insights, manage integrations, and track leaks in the conversion pipeline.
 
-First, run the development server:
+---
+
+## ✨ Features
+
+- 📊 Funnel Analytics Dashboard
+- 🔍 Insights Page
+- ⚠️ Leak Detection Cards
+- 🔗 Integrations Management
+- ⚙️ Settings Page
+- 🔐 Authentication Page
+- 🎨 Responsive UI with Tailwind CSS
+- ⚡ Smooth Animations with Framer Motion
+- 🗂️ State Management using Zustand
+
+---
+
+## 🛠️ Tech Stack
+
+- **Framework:** Next.js 16
+- **Language:** TypeScript
+- **Frontend:** React 19
+- **Styling:** Tailwind CSS 4
+- **Animations:** Framer Motion
+- **State Management:** Zustand
+- **Icons:** Lucide React
+
+---
+
+## 📁 Project Structure
+
+```
+src/
+├── app/
+│   ├── auth/
+│   ├── insights/
+│   ├── integrations/
+│   ├── onboarding/
+│   ├── settings/
+│   └── page.tsx
+├── components/
+│   ├── ActionNoteInput.tsx
+│   ├── FunnelCard.tsx
+│   ├── InsightCard.tsx
+│   ├── LeakAlertCard.tsx
+│   ├── StatusBadge.tsx
+│   └── TopBar.tsx
+├── lib/
+└── store/
+```
+
+---
+
+## 🚀 Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/Satwiksai36/Funnel-IQ.git
+```
+
+### Navigate to the project
+
+```bash
+cd Funnel-IQ
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 📦 Build for Production
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+npm start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📸 Screens
 
-## Deploy on Vercel
+- Dashboard
+- Insights
+- Integrations
+- Authentication
+- Settings
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🌟 Future Improvements
+
+- User Authentication
+- Database Integration
+- Real-time Analytics
+- Export Reports
+- AI-Powered Insights
+- Dark/Light Theme Toggle
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome. Feel free to fork this repository and submit a pull request.
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+### Made with ❤️ using Next.js and TypeScript
